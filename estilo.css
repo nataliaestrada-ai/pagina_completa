@@ -1,0 +1,73 @@
+body{ /*Los estilos se aplicaran a todo lo que este en el body*/
+    font-family: Arial, Helvetica, sans-serif; /*Cambia la tipografia*/
+    background-color: burlywood; /*El color de fondo del body*/
+}
+#contenedor{/*Es el elemento que agrupa a otros elementos dentro de el*/
+    border: 4px solid brown; /*Se aplican 4px de tamaño del borde con borde solido y se aplica el color del borde*/
+    margin: 30px; /*Se establece un margen de 30px*/
+    padding: 25px; /*Se aplican 25px de espacio entre el contenido y el borde*/
+    background-color: rgb(255, 223, 165); /*Se aplica el color de fondo del contenedor*/
+}
+header{ /*El contenido introductorio*/
+    border: 3px solid maroon; /*Se aplican 3px al borde solido y se aplica el color al borde*/
+    background-color: rgb(214, 102, 82); /*Se aplica el color de fondo*/
+    padding: 20px; /*Se aplican 20px de espacio entre el contenido y el borde*/
+    margin-bottom: 20px; /*Se aplican 20px de espacio entre el margen y el elemento siguiente en la parte inferior*/
+    text-align: center; /*Alinear el texto al centro*/
+}
+nav{/*Representa una seccion en la pagina*/
+    border: 3px solid rgb(180, 118, 25); /*Se aplican 3px al borde solido y se aplica el color del borde*/
+    background-color: rgb(241, 243, 151); /*Se aplica el color de fondo*/
+    padding: 15px; /*Se aplican 15px de espacio entre el contenido y el borde*/
+    margin-bottom: 20px; /*Se aplican 20px de espacio entre el margen y el elemento siguiente en la parte inferior*/
+    display: flex;  /*Se aplica para habilitar el modelo de diseño flexible para organizar los elementos dentro de un contenedor*/
+    justify-content: space-around; /*Se aplica para distribuir los elementos flex uniformemente a lo largo del eje principal, dejando el mismo espacio alrededor de cada elemento*/
+}
+nav a{ /*Son los enlaces que redireccionan a otras partes de la misma página*/
+    text-decoration: none; /*Quitar el subrayado del texto*/
+    color: rgb(70, 0, 0); /*Se selecciona el color de los enlaces*/
+    font-weight:bold; /*Se selecciona el grosor de la tipografia a uno grueso*/
+}
+
+.tarjetas{ /*Son contenedores que agupan información*/
+    border: 3px solid rgb(55, 71, 26);/*Se aplican 3px de grosor o tamaño al borde con borde solido y se aplica el color*/
+    background-color: rgb(102, 133, 49);/*Se aplica el color de fondo*/
+padding: 20px; /*Se aplican 20px de espacio entre el contenido y el borde*/
+margin-bottom: 20px;/*Se aplican 20px de espacio entre el margen y el elemento siguiente en la parte inferior*/
+display: flex; /*Se aplica para habilitar el modelo de diseño flexible para organizar los elementos dentro de un contenedor*/
+justify-content: space-around; /*Se aplica para distribuir los elementos flex uniformemente a lo largo del eje principal, dejando el mismo espacio alrededor de cada elemento*/
+}
+.card{/*Son las tarjetas*/
+    border: 3px solid rgb(102, 47, 47); /*Se aplican 3px de tamaño al borde, borde solido y se aplica el color*/
+    background-color: rgb(247, 240, 144); /*Se aplica el color de fondo para las 3 cartas*/
+    padding: 20px; /*Se aplican 25px de espacio entre el contenido y el borde*/
+    margin: 10px; /*Se aplican 10px de espacio entre un contenido y el otro*/
+    border-radius: 10px; /*Se aplica para redondear las esquinas exteriores de un elemento*/
+    width: 30%; /*Se aplica una anchura del 30%*/
+}
+.info{ /*Atributo de datos*/
+    border: 3px solid rgb(182, 58, 8); /*Se aplican 3px de tamaño al borde con borde solido y se aplica el color del borde*/
+    background-color: rgb(230, 112, 65); /*Se aplica el color de fondo*/
+    padding: 20px; /*Se aplican 20px de espacio entre el contenido y el borde*/
+    margin-bottom: 20px; /*Se aplican 20px de espacio entre el margen y el elemento siguiente en la parte inferior*/
+}
+footer{ /*Es el pie de pagina, ubicado en la parte inferior de la pagina*/
+border: 4px solid rgb(136, 45, 45); /*Se aplican 4px de tamaño al borde con borde solido y se aplica el color del borde*/
+background-color: rgb(228, 125, 125); /*Se aplica el color de fondo*/
+padding: 20px; /*Se aplican 20px de espacio entre el contenido y el borde*/
+text-align: center; /*Se alinea el texto al centro*/
+}
+
+@media(max-width:768px){/*Se utiliza para poder ver la pagina desde cualquier disposiivo y que se vea ordenado*/
+    .tarjetas{ /*Son los contenedores que agrupan información*/
+        flex-direction: column; /*Se especifica la direccion de los elementos en columnas*/
+        align-items: center; /*Alinea los elementos al centro*/
+    }
+    .card{ /*Es una tarjeta*/
+        width: 90%; /*Se aplica una anchura del 90%*/
+    }
+    nav{/*Representa una seccion en la pagina*7
+        flex-direction: column; /*Se especifica la dirección de los elementos flexibles en columnas*/
+        align-items: center; /*Alinea los elementos al centro*/
+    }
+}
